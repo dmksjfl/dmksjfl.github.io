@@ -30,6 +30,7 @@ Publications
 
 **Conference Papers**
 
+- [Breaking Sampled-Token Tunnel Vision Enables Robust Capability Transfer](https://openreview.net/forum?id=W8ySWD8L6y). <br> Jiashun Liu, Pengyuan Wang, Johan Obando-Ceron, **Jiafei Lyu**, Yangkun Chen, Kai Yang, Wenrui Zhou, Siye Wu, Jiaxuan Wang, Zeyuan Liu, Haoran He, Runze Liu, Saiyong Yang, Pablo Samuel Castro, Aaron Courville, Ling Pan. <br> *International Conference on Learning Representations (**ICLR**)*, 2027.
 - [DUDS: Dual-stage Data Selection for Efficient Reinforcement Learning with Verifiable Rewards](https://openreview.net/forum?id=cjuhKXBKYF). <br> Hongling Zheng, Li Shen, Zichuan Lin, **Jiafei Lyu**, Zhicong Lu, Shuhan Xu, Yong Luo, Deheng Ye, Dacheng Tao. <br> *Neural Information Processing Systems (**NeurIPS**)*, 2026
 - [ProAct: Agentic Lookahead in Interactive Environments](https://arxiv.org/pdf/2602.05327) <br> Yangbin Yu, Mingyu Yang, Junyou Li, Yiming Gao, Feiyu Liu, Yijun Yang, Zichuan Lin, **Jiafei Lyu**, Yicheng Liu, Zhicong Lu, Deheng Ye, Jie Jiang. <br> *European Conference on Computer Vision (**ECCV**)*, 2026
 - [Debiased Model-based Representations for Sample-efficient Continuous Control](https://arxiv.org/pdf/2605.11711). <br> **Jiafei Lyu**, Zichuan Lin, Scott Fujimoto, Kai Yang, Yangkun Chen, Saiyong Yang, Zongqing Lu, Deheng Ye. <br> *International Conference on Machine Learning (**ICML**)*, 2026.
