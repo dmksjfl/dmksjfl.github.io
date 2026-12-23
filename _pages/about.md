@@ -26,6 +26,7 @@ Publications
 - [UI-Voyager: A Self-Evolving GUI Agent Learning via Failed Experience](https://arxiv.org/pdf/2603.24533). <br> Zichuan Lin<sup>\*</sup>, Feiyu Liu<sup>\*</sup>, Yijun Yang<sup>\*</sup>, **Jiafei Lyu**<sup>\*</sup>, Yiming Gao<sup>\*</sup>, Yicheng Liu<sup>\*</sup>, Zhicong Lu, Yangbin Yu, Mingyu Yang, Junyou Li, Deheng Ye, Jie Jiang
 - [Consolidating RLVR Capabilities Across Domains: A Deep Dive into Fusion Paradigms](https://arxiv.org/pdf/2608.27409). <br> Siye Wu, Kai Yang, Yuchen Cai, Xin Xu, Peng-Yuan Wang, Jiaxuan Wang, Jiashun Liu, **Jiafei Lyu**, Yangkun Chen, Saiyong Yang, Yanghua Xiao
 - [Beyond Prompt Count: How Data Shapes Transfer in On-Policy Distillation](https://arxiv.org/pdf/2609.37377). <br> Jiaxuan Wang, **Jiafei Lyu**, Yuchen Cai, Siye Wu, Pengyuan Wang, Jiashun Liu, Xiang Cheng, Kai Yang, Yangkun Chen, Saiyong Yang, Lanzhe Guo
+- [Merge Once, Then Distill: Rethinking When to Use Expert Weights in Multi-Teacher On-Policy Distillation](https://arxiv.org/pdf/2612.28478). <br> Yongxian Wei, **Jiafei Lyu**, Saiyong Yang, Chun Yuan, Li Shen
 
 
 **Conference Papers**
